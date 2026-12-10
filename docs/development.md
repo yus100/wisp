@@ -50,7 +50,7 @@ Resources/ghostty-grok --dry-run --cwd ~/code/app --prompt "fix it"
 
 ## What the tests cannot cover
 
-Some paths need a person at the Mac: the global hotkeys (synthetic key events cannot reach Carbon hotkeys without Accessibility permission), the live microphone, the macOS permission prompts (including Screen Recording for **Attach Window**), dragging files onto the panel, the file picker, notifications (which need a certificate-signed build), and Ghostty actually drawing a window. Ghostty starts a window's shell only once the window is drawn, so the hand-off cannot be checked while the screen is locked. After changing those areas, check them by hand: tap and hold `⌥Space`, dictate with `⌥⇧Space`, press `⌘⇧A` over another app, drag a file from Finder onto the panel, use **Choose Files…**, and press `⌘↩` on a conversation.
+Some paths need a person at the Mac: the global hotkeys (synthetic key events cannot reach Carbon hotkeys without Accessibility permission), the live microphone, the macOS permission prompts (including Screen Recording for **Attach Window**), dragging files onto the panel, the file picker, notifications (which need a certificate-signed build), and Ghostty actually drawing a window. Ghostty starts a window's shell only once the window is drawn, so the hand-off cannot be checked while the screen is locked. After changing those areas, check them by hand: tap and hold `⌃⌥Space`, dictate with `⌥⇧Space`, press `⌘⇧A` over another app, drag a file from Finder onto the panel, use **Choose Files…**, and press `⌘↩` on a conversation.
 
 ## Debugging
 

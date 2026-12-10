@@ -20,14 +20,14 @@
   <img src="docs/assets/panel.png" width="820" alt="Wisp answering a question about disk space">
 </p>
 
-Tap **⌥ Space** from anywhere. Type or say what you need. Wisp answers with an AI agent that can see your Mac: your files, your apps, your terminal. When a quick question turns into real work, press **⌘ ↩** and the conversation becomes a full coding session.
+Tap **⌃⌥ Space** from anywhere. Type or say what you need. Wisp answers with an AI agent that can see your Mac: your files, your apps, your terminal. When a quick question turns into real work, press **⌘ ↩** and the conversation becomes a full coding session.
 
 ## Why Wisp
 
 - **Instant.** The agent stays warm in the background, so answers start streaming in a second or two.
 - **Knows your machine.** It reads files, runs commands, and searches the web. No pasting context into a chat window.
 - **Show it what you see.** ⌘ ⇧ A attaches the window you were just in. Paste or drop files and images too.
-- **Talk to it.** Hold ⌥ Space and speak; let go to send. Or go hands-free with ⌥ ⇧ Space.
+- **Talk to it.** Hold ⌃⌥ Space and speak; let go to send. Or go hands-free with ⌥ ⇧ Space.
 - **Your skills, one slash away.** Type `/` for Grok Build's commands, skills, and workflows.
 - **Ask and walk away.** Close the panel mid-answer; a dot on the menu bar icon tells you it's ready.
 - **Grows into real work.** One keystroke moves the conversation, context and all, into a coding session in [Ghostty](https://ghostty.org).
@@ -59,14 +59,14 @@ git clone https://github.com/yus100/wisp.git
 cd wisp && make install
 ```
 
-Then tap **⌥ Space**. Wisp starts when you log in, so the hotkey is always there. macOS asks for the microphone, folder access, and Screen Recording (for attaching windows) the first time Wisp needs each.
+Then tap **⌃⌥ Space**. Wisp starts when you log in, so the hotkey is always there. macOS asks for the microphone, folder access, and Screen Recording (for attaching windows) the first time Wisp needs each.
 
 ## Shortcuts
 
 | Keys | Action |
 | --- | --- |
-| **⌥ Space** | Show or hide Wisp |
-| **⌥ Space**, hold | Talk; release to send |
+| **⌃⌥ Space** | Show or hide Wisp |
+| **⌃⌥ Space**, hold | Talk; release to send |
 | **⌥ ⇧ Space** | Hands-free voice |
 | **↩** | Send (follow-ups keep the context) |
 | **⌘ ⇧ A** | Attach the window you were in |

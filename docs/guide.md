@@ -6,8 +6,8 @@ Everything beyond the [README](../README.md): shortcuts, attachments, slash comm
 
 | Keys | Action |
 | --- | --- |
-| **⌥ Space**, tap | Show or hide Wisp |
-| **⌥ Space**, hold | Push to talk: speak while holding, release to send |
+| **⌃⌥ Space**, tap | Show or hide Wisp |
+| **⌃⌥ Space**, hold | Push to talk: speak while holding, release to send |
 | **⌥ ⇧ Space** | Hands-free voice: sends after a short pause; press again to send now |
 | **↩** | Send. Follow-ups stay in the same conversation |
 | **⇧ ↩** or **⌥ ↩** | New line |
@@ -43,7 +43,7 @@ Commands that only open a view in Grok Build's terminal UI, such as `/context` a
 
 ## Voice
 
-Hold **⌥ Space** to talk and let go to send, or press **⌥ ⇧ Space** to dictate hands-free. Hands-free dictation keeps listening through pauses and sends once you have been quiet for 2.5 seconds (`voicePauseSeconds`); press **↩** or the hotkey to send sooner. Speech goes to the speech-to-text service Grok Build's voice mode uses, signed in with your existing Grok login, so there is no key to set up. To use an xAI API key instead, export `XAI_API_KEY` in your shell profile.
+Hold **⌃⌥ Space** to talk and let go to send, or press **⌥ ⇧ Space** to dictate hands-free. Hands-free dictation keeps listening through pauses and sends once you have been quiet for 2.5 seconds (`voicePauseSeconds`); press **↩** or the hotkey to send sooner. Speech goes to the speech-to-text service Grok Build's voice mode uses, signed in with your existing Grok login, so there is no key to set up. To use an xAI API key instead, export `XAI_API_KEY` in your shell profile.
 
 ## Coding sessions in Ghostty
 
@@ -64,7 +64,7 @@ Hold **⌥ Space** to talk and let go to send, or press **⌥ ⇧ Space** to dic
 
 | Key | Default | Meaning |
 | --- | --- | --- |
-| `hotkey` | `option+space` | Tap to toggle Wisp, hold to talk |
+| `hotkey` | `ctrl+option+space` | Tap to toggle Wisp, hold to talk |
 | `voiceHotkey` | `option+shift+space` | Hands-free voice |
 | `model` | `""` | Model for quick answers (set it with ⌘ M); empty uses your Grok Build default |
 | `reasoningEffort` | `low` | `minimal`, `low`, `medium`, `high`, or `xhigh` (set it with ⌘ M); empty uses the model's default |
@@ -114,7 +114,7 @@ Everything except show, hide, and toggle needs `"remoteControl": true`, because 
 | Problem | Fix |
 | --- | --- |
 | The hotkey does nothing after a restart | Wisp wasn't running. It starts at login when `launchAtLogin` is on (the default) and it's installed in an Applications folder; check that **Wisp** is on under Login Items in System Settings |
-| The hotkey does nothing while Wisp runs | Another app may use the same shortcut (ChatGPT and Gemini both default to ⌥ Space). Turn theirs off or set `hotkey` to something else |
+| The hotkey does nothing while Wisp runs | Another app may use the same shortcut. Grokbot, ChatGPT, and Gemini use ⌥ Space; Wisp's default is ⌃⌥ Space. Turn theirs off or set `hotkey` to something else |
 | "Could not find the grok CLI" | Install [Grok Build](https://x.ai/cli), or set `grokPath` |
 | Voice says it needs a login | Run `grok login` in a terminal |
 | "Wisp is not allowed to control Ghostty" | Click **Open Settings** in the notice and turn on Ghostty under Wisp |

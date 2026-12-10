@@ -7,7 +7,7 @@ public struct WispConfig: Codable, Equatable, Sendable {
     }
 
     /// Tap to show or hide the panel; hold to talk (release sends).
-    public var hotkey = "option+space"
+    public var hotkey = "ctrl+option+space"
     /// Hands-free voice: opens the panel listening and sends after a pause.
     public var voiceHotkey = "option+shift+space"
     /// Model for quick answers. Empty uses the Grok Build default.

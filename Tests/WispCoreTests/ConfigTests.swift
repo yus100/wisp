@@ -22,7 +22,7 @@ import Testing
         #expect(problem == nil)
         #expect(config.model == "grok-4.7")
         #expect(config.ghosttyTarget == .tab)
-        #expect(config.hotkey == "option+space")
+        #expect(config.hotkey == "ctrl+option+space")
         #expect(config.reasoningEffort == "low")
         #expect(!config.remoteControl)
         #expect(config.notifyWhenDone)
